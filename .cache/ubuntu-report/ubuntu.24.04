@@ -1,0 +1,41 @@
+{
+  "Version": "24.04",
+  "OEM": {
+    "Vendor": "HP",
+    "Product": "HP Pro Tower 280 G9 E PCI Desktop PC",
+    "Family": "103C_53307F HP 200 Series"
+  },
+  "BIOS": {
+    "Vendor": "AMI",
+    "Version": "F.31"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v3",
+  "GPU": [
+    {
+      "Vendor": "8086",
+      "Model": "a780"
+    }
+  ],
+  "RAM": 16.1,
+  "Partitions": [
+    155.3,
+    0.1
+  ],
+  "Screens": [
+    {
+      "Size": "440mmx240mm",
+      "Resolution": "1600x900",
+      "Frequency": "59.95"
+    }
+  ],
+  "Autologin": false,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "en_US",
+  "Timezone": "Asia/Kolkata"
+}

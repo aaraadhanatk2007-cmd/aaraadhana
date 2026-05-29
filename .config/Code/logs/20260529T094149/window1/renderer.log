@@ -1,0 +1,37 @@
+2026-05-29 09:41:50.583 [info] Started local extension host with pid 5208.
+2026-05-29 09:41:50.603 [info] Started initializing default profile extensions in extensions installation folder. file:///home/student/.vscode/extensions
+2026-05-29 09:41:50.709 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/student/.vscode/extensions
+2026-05-29 09:41:50.913 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-29 09:41:51.184 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-29 09:41:53.424 [info] Auto updating outdated extensions. github.copilot-chat
+2026-05-29 09:41:53.539 [info] [perf] Render performance baseline is 27ms
+2026-05-29 09:41:55.914 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-29 09:50:35.563 [info] Started local extension host with pid 5496.
+2026-05-29 09:50:35.807 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-29 09:50:36.051 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-29 09:50:38.258 [info] [perf] Render performance baseline is 13ms
+2026-05-29 09:50:40.808 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-29 09:52:34.246 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/NGEyMzNjM2MtNjI4Mi00YTljLTg2YTctOGJjY2M5NTIwNjVl. requestInProgress=false, pendingRequests=0
+2026-05-29 09:52:34.247 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/NGEyMzNjM2MtNjI4Mi00YTljLTg2YTctOGJjY2M5NTIwNjVl. requestInProgress=false, pendingRequests=0
+2026-05-29 10:26:14.603 [error] Cannot read properties of undefined (reading 'start'): TypeError: Cannot read properties of undefined (reading 'start')
+	at Jn.provideCompletionItemsInternal (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:25:8333)
+	at Jn.provideCompletionItems (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:25:6806)
+	at i.provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:530:152244)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:530:180736
+	at i._withAdapter (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:530:169658)
+	at i.$provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:530:180713)
+	at i._doInvokeHandler (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:157623)
+	at i._invokeHandler (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:157371)
+	at i._receiveRequest (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:156102)
+	at i._receiveOneMessage (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154991)
+	at lp.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:153066)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3244)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3562)
+	at ss.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:8437)
+	at lp.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:805:9911)
+	at E._deliver (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3244)
+	at E.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3562)
+	at ss.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:8437)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:805:8082)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)

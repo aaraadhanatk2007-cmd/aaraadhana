@@ -1,0 +1,6 @@
+2026-05-29 09:41:54.434 [info] Getting Manifest... github.copilot-chat
+2026-05-29 09:41:54.583 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.120.0","date":"2026-05-12T20:17:22Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/student/.vscode/extensions/extensions.json","path":"/home/student/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":true}
+2026-05-29 09:41:56.284 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 893ms.
+2026-05-29 09:41:56.568 [info] Extracted extension to file:///home/student/.vscode/extensions/github.copilot-chat-0.48.1: github.copilot-chat
+2026-05-29 09:41:56.577 [info] Renamed to /home/student/.vscode/extensions/github.copilot-chat-0.48.1
+2026-05-29 09:41:56.593 [info] Extension installed successfully: github.copilot-chat vscode-userdata:/home/student/.vscode/extensions/extensions.json
